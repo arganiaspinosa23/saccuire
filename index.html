@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Medina Heritage Saddle Bag – Argania Spinosa | Handgefertigt in Fès, versandt aus Zürich</title>
+  <meta name="description"
+    content="Ein Unikat aus vegetabil gegerbtem Leder – 40 Stunden Handgravur in Fès, Qualitätskontrolle und Versand aus Zürich. Nur 10 Exemplare im Batch #1." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    /* ── Design Tokens ───────────────────────────────────────── */
+    :root {
+      --cognac: #C17A3A;
+      --cognac-deep: #8B4E1C;
+      --cognac-wash: #FAF4EA;
+      --brass: #B5862A;
+      --brass-pale: #EDD090;
+      --brass-dim: #9A6F1A;
+      --snow: #FEFCF9;
+      --ink: #1A110A;
+      --ink-soft: #2E1E12;
+      --muted: #8A7060;
+      --rule: #E8DDCC;
+      --serif: 'Cormorant Garamond', serif;
+      --sans: 'Inter', sans-serif;
+      --trans: all 0.36s ease;
+      --shadow-md: 0 12px 32px rgba(26, 17, 10, .10);
+      --shadow-lg: 0 24px 60px rgba(26, 17, 10, .16);
+    }
+
+    /* ── Reset & Base ────────────────────────────────────────── */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--sans);
+      background: var(--snow);
+      color: var(--ink);
+      margin: 0;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1120px;
+      margin: auto;
+    }
+
+    img {
+      display: block;
+    }
+
+    /* ── Header ──────────────────────────────────────────────── */
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(254, 252, 249, .96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+      z-index: 100;
+      padding: 14px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      font-style: italic;
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .logo-sub {
+      font-size: 0.62rem;
+      font-weight: 400;
+      font-style: normal;
+      display: block;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+
+    /* ── Buttons ─────────────────────────────────────────────── */
+    .btn-main {
+      background: var(--cognac-deep);
+      color: white;
+      padding: 14px 30px;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      transition: var(--trans);
+    }
+
+    .btn-main:hover {
+      background: var(--cognac);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(139, 78, 28, .30);
+    }
+
+    /* ── Hero ────────────────────────────────────────────────── */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 88vh;
+      align-items: center;
+      gap: 60px;
+      padding: 60px 5%;
+    }
+
+    .hero-img {
+      width: 100%;
+      border-radius: 6px;
+      box-shadow: var(--shadow-lg);
+      transition: var(--trans);
+    }
+
+    .hero-img:hover {
+      transform: scale(1.01);
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 3.5px;
+      font-size: 0.68rem;
+      color: var(--brass);
+      font-weight: 500;
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: 3.6rem;
+      line-height: 1.08;
+      margin: 16px 0 20px;
+      font-weight: 600;
+    }
+
+    .hero h1 i {
+      font-weight: 300;
+    }
+
+    .hero-desc {
+      color: var(--muted);
+      line-height: 1.85;
+      font-size: 1.05rem;
+      font-weight: 300;
+      max-width: 440px;
+    }
+
+    .price {
+      font-family: var(--serif);
+      font-size: 2.4rem;
+      color: var(--cognac-deep);
+      margin: 22px 0;
+      font-weight: 600;
+    }
+
+    .price-note {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: -14px;
+      margin-bottom: 28px;
+    }
+
+    .scarcity {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 14px;
+    }
+
+    /* ── Trust Strip ─────────────────────────────────────────── */
+    .trust-strip {
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding: 22px 0;
+      background: var(--cognac-wash);
+    }
+
+    .trust-strip .container {
+      display: flex;
+      justify-content: center;
+      gap: 0;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 0 40px;
+      border-right: 1px solid var(--rule);
+    }
+
+    .trust-item:last-child {
+      border-right: none;
+    }
+
+    .trust-icon {
+      font-size: 1.4rem;
+      flex-shrink: 0;
+    }
+
+    .trust-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-weight: 600;
+      color: var(--brass-dim);
+      margin-bottom: 2px;
+    }
+
+    .trust-desc {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 300;
+    }
+
+    /* ── Gallery ─────────────────────────────────────────────── */
+    .gallery-section {
+      padding: 100px 0 80px;
+      background: var(--snow);
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-heading .eyebrow {
+      margin-bottom: 12px;
+    }
+
+    .section-heading h2 {
+      font-family: var(--serif);
+      font-size: 2.8rem;
+      font-weight: 600;
+      margin: 0 0 14px;
+      line-height: 1.1;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-weight: 300;
+      font-size: 0.95rem;
+      max-width: 520px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 5px;
+      background: var(--cognac-wash);
+      aspect-ratio: 4 / 3;
+      cursor: zoom-in;
+    }
+
+    .gallery-item.tall {
+      aspect-ratio: 3 / 4;
+    }
+
+    .gallery-item.featured {
+      grid-column: span 2;
+      aspect-ratio: 16 / 9;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.04);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 14px 18px;
+      background: linear-gradient(transparent, rgba(26, 17, 10, .65));
+      color: white;
+      font-size: 0.72rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 500;
+      opacity: 0;
+      transform: translateY(6px);
+      transition: var(--trans);
+    }
+
+    .gallery-item:hover .gallery-caption {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ── Craftsmanship Section ───────────────────────────────── */
+    .craft-section {
+      background: var(--ink-soft);
+      color: white;
+      padding: 110px 0;
+    }
+
+    .craft-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .craft-text .eyebrow {
+      color: var(--brass-pale);
+    }
+
+    .craft-text h2 {
+      font-family: var(--serif);
+      font-size: 2.8rem;
+      font-weight: 600;
+      line-height: 1.1;
+      margin: 16px 0 26px;
+    }
+
+    .craft-text p {
+      color: rgba(255, 255, 255, .65);
+      line-height: 1.9;
+      font-weight: 300;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .craft-pillars {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-top: 10px;
+    }
+
+    .craft-pillar {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+
+    .pillar-num {
+      font-family: var(--serif);
+      font-size: 2rem;
+      color: var(--brass-pale);
+      line-height: 1;
+      flex-shrink: 0;
+      width: 36px;
+      font-style: italic;
+    }
+
+    .pillar-body strong {
+      display: block;
+      font-size: 0.8rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--brass-pale);
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .pillar-body p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, .55);
+      line-height: 1.7;
+    }
+
+    .craft-img-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .craft-img-wrap img {
+      width: 100%;
+      border-radius: 4px;
+      object-fit: cover;
+      height: 200px;
+      transition: var(--trans);
+    }
+
+    .craft-img-wrap img:first-child {
+      grid-column: span 2;
+      height: 260px;
+    }
+
+    .craft-img-wrap img:hover {
+      opacity: 0.85;
+    }
+
+    /* ── Reservation Form ────────────────────────────────────── */
+    .wl-section {
+      background: var(--ink);
+      color: white;
+      padding: 110px 0;
+      text-align: center;
+    }
+
+    .wl-form {
+      max-width: 520px;
+      margin: 44px auto 0;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .form-input {
+      padding: 15px 16px;
+      border-radius: 3px;
+      border: 1px solid #2E2218;
+      background: #1E1410;
+      color: white;
+      font-family: var(--sans);
+      font-size: 0.9rem;
+      transition: border-color 0.25s;
+      outline: none;
+    }
+
+    .form-input::placeholder {
+      color: #5C4A3A;
+    }
+
+    .form-input:focus {
+      border-color: var(--brass);
+    }
+
+    .btn-submit {
+      background: var(--brass-pale);
+      color: var(--ink);
+      padding: 20px;
+      border: none;
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border-radius: 3px;
+      transition: var(--trans);
+      margin-top: 6px;
+    }
+
+    .btn-submit:hover {
+      background: #F5DFA0;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(181, 134, 42, .30);
+    }
+
+    .btn-submit:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .form-privacy {
+      font-size: 0.72rem;
+      color: #4A3A2A;
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    /* ── Success State ───────────────────────────────────────── */
+    .wl-success {
+      display: none;
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .wl-success.show {
+      display: block;
+    }
+
+    .suc-icon {
+      font-size: 2.8rem;
+      color: var(--brass-pale);
+      margin-bottom: 24px;
+    }
+
+    .suc-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 480px;
+      margin: 36px auto 0;
+      text-align: left;
+    }
+
+    .suc-step {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .suc-step-num {
+      background: var(--brass);
+      color: var(--ink);
+      font-size: 0.7rem;
+      font-weight: 700;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .suc-step p {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, .7);
+      line-height: 1.65;
+      margin: 0;
+      font-weight: 300;
+    }
+
+    /* ── WhatsApp Button ─────────────────────────────────────── */
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 40px;
+      padding: 16px 32px;
+      background: transparent;
+      border: 1.5px solid var(--brass);
+      border-radius: 3px;
+      color: var(--brass-pale);
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: var(--trans);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--brass);
+      color: var(--ink);
+      border-color: var(--brass);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(181, 134, 42, .30);
+    }
+
+    .btn-whatsapp svg {
+      flex-shrink: 0;
+      transition: var(--trans);
+    }
+
+    .btn-whatsapp:hover svg path {
+      fill: var(--ink);
+    }
+
+    .select-input {
+      padding: 15px 16px;
+      border-radius: 3px;
+      border: 1px solid #2E2218;
+      background: #1E1410;
+      color: white;
+      font-family: var(--sans);
+      font-size: 0.9rem;
+      transition: border-color 0.25s;
+      outline: none;
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238A7060' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      cursor: pointer;
+    }
+
+    .select-input:focus {
+      border-color: var(--brass);
+    }
+
+    .select-input option {
+      background: #1E1410;
+    }
+
+    /* ── Footer ──────────────────────────────────────────────── */
+    footer {
+      background: #120C06;
+      color: rgba(255, 255, 255, .4);
+      padding: 36px 0;
+      text-align: center;
+      font-size: 0.75rem;
+      letter-spacing: 0.5px;
+      line-height: 1.8;
+    }
+
+    footer a {
+      color: rgba(255, 255, 255, .5);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--brass-pale);
+    }
+
+    /* ── Responsive ──────────────────────────────────────────── */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        min-height: unset;
+        padding: 50px 5% 60px;
+        text-align: center;
+        gap: 36px;
+      }
+
+      .hero h1 {
+        font-size: 2.8rem;
+      }
+
+      .hero-desc {
+        max-width: 100%;
+      }
+
+      .trust-strip .container {
+        flex-direction: column;
+        gap: 0;
+      }
+
+      .trust-item {
+        border-right: none;
+        border-bottom: 1px solid var(--rule);
+        padding: 18px 20px;
+      }
+
+      .trust-item:last-child {
+        border-bottom: none;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .gallery-item.featured {
+        grid-column: span 2;
+      }
+
+      .craft-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+      }
+
+      .craft-img-wrap {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-item.featured {
+        grid-column: span 1;
+      }
+
+      .hero h1 {
+        font-size: 2.4rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ══ HEADER ═══════════════════════════════════════════════ -->
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="#">
+          Argania Spinosa
+          <span class="logo-sub">Fès &amp; Zürich</span>
+        </a>
+        <button class="btn-main" onclick="document.getElementById('reservierung').scrollIntoView({behavior:'smooth'})">
+          Batch #1 Reservieren
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ══ HERO ═════════════════════════════════════════════════ -->
+    <section class="hero">
+      <div>
+        <img src="img_front.png" alt="Medina Heritage Saddle Bag – Vorderansicht" class="hero-img"
+          onerror="this.src='https://placehold.co/680x720/FAF4EA/8A7060?text=Argania+Spinosa'">
+      </div>
+      <div>
+        <p class="eyebrow">Meisterhafte Handarbeit · Seit einer Generation</p>
+        <h1>The Medina Heritage<br><i>Saddle Bag</i></h1>
+        <p class="hero-desc">
+          Jede Tasche ist ein Unikat: Über 40 Stunden Handgravur durch einen erfahrenen
+          Artisan in Fès – aus vegetabil gegerbtem Leder, das mit den Jahren eine
+          unverwechselbare Patina entwickelt.
+        </p>
+        <div class="price">CHF 245</div>
+        <p class="price-note">Keine Vorauszahlung · Sie zahlen erst bei Versand aus Zürich</p>
+        <button class="btn-main" onclick="document.getElementById('reservierung').scrollIntoView({behavior:'smooth'})">
+          Platz in Batch #1 sichern →
+        </button>
+        <p class="scarcity">✦ Batch #1: Limitiert auf 10 Exemplare.</p>
+      </div>
+    </section>
+
+    <!-- ══ TRUST STRIP ══════════════════════════════════════════ -->
+    <div class="trust-strip">
+      <div class="container">
+        <div class="trust-item">
+          <span class="trust-icon">🇲🇦</span>
+          <div>
+            <div class="trust-label">Gefertigt in Fès</div>
+            <div class="trust-desc">40 Stunden Handgravur pro Stück</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🇨🇭</span>
+          <div>
+            <div class="trust-label">Versand aus Zürich</div>
+            <div class="trust-desc">Qualitätskontrolle &amp; Lieferung in der Schweiz</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🌿</span>
+          <div>
+            <div class="trust-label">Nachhaltiges Leder</div>
+            <div class="trust-desc">Traditionell vegetabil gegerbt</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">✦</span>
+          <div>
+            <div class="trust-label">Kein Risiko</div>
+            <div class="trust-desc">Zahlung erst nach Fertigstellung</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ GALLERY ══════════════════════════════════════════════ -->
+    <section class="gallery-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Alle Perspektiven</p>
+          <h2>Das Produkt im Detail</h2>
+          <p>Jede Ansicht erzählt von einem anderen Aspekt der Handwerkskunst – von der Gravur bis zur sorgfältig
+            verarbeiteten Naht.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item featured">
+            <img src="img_front.png" alt="Vorderansicht – Medina Heritage Saddle Bag"
+              onerror="this.style.display='none'">
+            <div class="gallery-caption">Vorderansicht</div>
+          </div>
+
+          <div class="gallery-item">
+            <img src="img_back.png" alt="Rückansicht" onerror="this.style.display='none'">
+            <div class="gallery-caption">Rückansicht</div>
+          </div>
+
+          <div class="gallery-item">
+            <img src="img_side.png" alt="Seitenansicht" onerror="this.style.display='none'">
+            <div class="gallery-caption">Seitenansicht</div>
+          </div>
+
+          <div class="gallery-item">
+            <img src="img_interior.png" alt="Innenansicht" onerror="this.style.display='none'">
+            <div class="gallery-caption">Innenansicht</div>
+          </div>
+
+          <div class="gallery-item">
+            <img src="img_base.png" alt="Bodenansicht" onerror="this.style.display='none'">
+            <div class="gallery-caption">Bodenverarbeitung</div>
+          </div>
+
+          <div class="gallery-item">
+            <img src="img_engraving.png" alt="Handgravur – Detail" onerror="this.style.display='none'">
+            <div class="gallery-caption">Handgravur · Detail</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ CRAFTSMANSHIP ════════════════════════════════════════ -->
+    <section class="craft-section">
+      <div class="container">
+        <div class="craft-grid">
+          <div class="craft-text">
+            <p class="eyebrow">Materialien &amp; Prozess</p>
+            <h2>Meisterhafte<br>Handarbeit</h2>
+            <p>
+              Die Medina Heritage Saddle Bag entsteht ausschliesslich in der traditionellen
+              Lederverarbeitung der Medina von Fès – einer der ältesten und renommiertesten
+              Handwerkszentren der Welt.
+            </p>
+            <p>
+              Unser Atelier arbeitet ausschliesslich mit vegetabil gegerbtem Vollnarbenleder,
+              das ohne chemische Beschleuniger nach traditionellen Methoden hergestellt wird.
+              Das Resultat: ein lebendiges Material, das mit Gebrauch tiefer und charaktervoller wird.
+            </p>
+
+            <div class="craft-pillars">
+              <div class="craft-pillar">
+                <span class="pillar-num">01</span>
+                <div class="pillar-body">
+                  <strong>Nachhaltiges Leder</strong>
+                  <p>Vegetabil gegerbtes Vollnarbenleder aus marokkanischer Herkunft.
+                    Frei von Chrom und synthetischen Beschleunigern – biologisch abbaubar
+                    und über Generationen haltbar.</p>
+                </div>
+              </div>
+              <div class="craft-pillar">
+                <span class="pillar-num">02</span>
+                <div class="pillar-body">
+                  <strong>40 Stunden Handgravur</strong>
+                  <p>Jede Verzierung wird mit traditionellen Stempeln und Werkzeugen
+                    in das noch feuchte Leder eingearbeitet – eine Technik, die in Fès
+                    seit Jahrhunderten weitergegeben wird.</p>
+                </div>
+              </div>
+              <div class="craft-pillar">
+                <span class="pillar-num">03</span>
+                <div class="pillar-body">
+                  <strong>Qualitätskontrolle in Zürich</strong>
+                  <p>Jede fertiggestellte Tasche wird vor dem Versand in Zürich geprüft.
+                    Versand erfolgt diskret, versichert und mit Sendungsverfolgung.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="craft-img-wrap">
+            <img src="img_engraving.png" alt="Handgravur – Detail" onerror="this.style.display='none'">
+            <img src="img_interior.png" alt="Innenansicht" onerror="this.style.display='none'">
+            <img src="img_base.png" alt="Bodenverarbeitung" onerror="this.style.display='none'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ RESERVATION FORM ══════════════════════════════════════ -->
+    <section id="reservierung" class="wl-section">
+      <div class="container">
+        <div id="wl-content">
+          <p class="eyebrow" style="color: var(--brass-pale); margin-bottom: 12px;">Batch #1 · Nur 10 Exemplare</p>
+          <h2 style="font-family: var(--serif); font-size: 2.8rem; margin: 0 0 14px; font-weight: 600;">
+            Reservierung anfragen.
+          </h2>
+          <p
+            style="opacity: 0.55; max-width: 560px; margin: 0 auto; font-size: 0.92rem; font-weight: 300; line-height: 1.8;">
+            Sichern Sie sich unverbindlich einen Platz im ersten Batch. Wir prüfen Ihre Anfrage
+            manuell und kontaktieren Sie innerhalb von 24 Stunden. Die Zahlung erfolgt
+            ausschliesslich nach Fertigstellung – direkt vor dem Versand aus Zürich.
+          </p>
+
+          <form class="wl-form" id="wl-form" novalidate>
+            <select class="select-input" id="f-anrede" required>
+              <option value="" disabled selected>Anrede *</option>
+              <option value="Herr">Herr</option>
+              <option value="Frau">Frau</option>
+              <option value="">Keine Angabe</option>
+            </select>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+              <input class="form-input" type="text" id="f-fname" placeholder="Vorname" required
+                autocomplete="given-name">
+              <input class="form-input" type="text" id="f-lname" placeholder="Nachname" required
+                autocomplete="family-name">
+            </div>
+            <input class="form-input" type="email" id="f-email" placeholder="E-Mail-Adresse" required
+              autocomplete="email">
+            <input class="form-input" type="tel" id="f-phone" placeholder="Telefon (optional)" autocomplete="tel">
+            <textarea class="form-input" id="f-wish" placeholder="Anmerkungen für die Werkstatt (z. B. Gravur-Wünsche)"
+              rows="3"></textarea>
+            <button class="btn-submit" type="submit" id="submit-btn">✦ Jetzt unverbindlich reservieren</button>
+            <p class="form-privacy">
+              Ihre Daten werden vertraulich behandelt und ausschliesslich für die Bearbeitung
+              Ihrer Reservierungsanfrage verwendet.
+            </p>
+          </form>
+        </div>
+
+        <div class="wl-success" id="wl-success">
+          <div class="suc-icon">✦</div>
+          <h2 id="suc-greeting"
+            style="font-family: var(--serif); font-size: 2.6rem; color: var(--brass-pale); font-weight: 600; margin: 0 0 16px;">
+            Vielen Dank!
+          </h2>
+          <p id="suc-intro"
+            style="max-width: 540px; margin: 0 auto; font-size: 0.95rem; color: rgba(255,255,255,.72); line-height: 1.85; font-weight: 300;">
+            Ihre Reservierung für die Medina Heritage Saddle Bag ist bei uns eingegangen.
+            Wir prüfen derzeit die Verfügbarkeit in unserem Atelier und werden Sie
+            in Kürze per E-Mail kontaktieren.
+          </p>
+          <div class="suc-steps">
+            <div class="suc-step">
+              <span class="suc-step-num">1</span>
+              <p><strong style="color: rgba(255,255,255,.85); font-weight: 500;">Bestätigung per E-Mail</strong><br>
+                Sie erhalten innerhalb von 24 Stunden eine persönliche Bestätigung an die angegebene Adresse.</p>
+            </div>
+            <div class="suc-step">
+              <span class="suc-step-num">2</span>
+              <p><strong style="color: rgba(255,255,255,.85); font-weight: 500;">Fertigung durch das Atelier in
+                  Fès</strong><br>
+                Nach Bestätigung beginnt die Werkstatt mit der Auswahl des Leders und der individuellen Gravur.</p>
+            </div>
+            <div class="suc-step">
+              <span class="suc-step-num">3</span>
+              <p><strong style="color: rgba(255,255,255,.85); font-weight: 500;">Zahlung &amp; Versand aus
+                  Zürich</strong><br>
+                Sie erhalten die Zahlungsaufforderung erst, wenn Ihre Tasche die Qualitätsprüfung in Zürich bestanden
+                hat.</p>
+            </div>
+          </div>
+
+          <a id="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+                fill="%23EDD090" />
+              <path
+                d="M12 2C6.477 2 2 6.477 2 12c0 1.89.518 3.658 1.418 5.168L2 22l4.968-1.391A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.076-1.126l-.292-.174-3.025.847.847-3.025-.174-.292A7.946 7.946 0 014 12c0-4.418 3.582-8 8-8s8 3.582 8 8-3.582 8-8 8z"
+                fill="%23EDD090" />
+            </svg>
+            Persönlicher Kontakt via WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ════════════════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <p
+        style="font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-style: italic; color: rgba(255,255,255,.55); margin-bottom: 10px;">
+        Argania Spinosa
+      </p>
+      <p>Handgefertigt in Fès · Qualitätskontrolle &amp; Versand aus Zürich<br>
+        Kontakt: <a href="mailto:hello@arganiaspinosa.ch">hello@arganiaspinosa.ch</a>
+      </p>
+      <p style="margin-top:14px; font-size: 0.68rem; opacity: .5;">
+        © 2025 Argania Spinosa. Alle Rechte vorbehalten.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ══ SCRIPT (unchanged) ════════════════════════════════════ -->
+  <script>
+    // ── الرابط الجديد (Version 4) ──────────────────────────────
+    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwJYofUMSXe_CCz5NPFJCqOo3pJsesmMX_yGMbhuqp7-0bMXs-r2LuKzopycft5xJ4n/exec';
+    // ─────────────────────────────────────────────────────────────
+
+    document.getElementById('wl-form').addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const btn = document.getElementById('submit-btn');
+      const origText = btn.textContent;
+      btn.textContent = '⏳ Wird gespeichert...';
+      btn.disabled = true;
+
+      const payload = {
+        timestamp: new Date().toISOString(),
+        vorname: document.getElementById('f-fname').value.trim(),
+        nachname: document.getElementById('f-lname').value.trim(),
+        email: document.getElementById('f-email').value.trim(),
+        telefon: document.getElementById('f-phone').value.trim() || '—',
+        notizen: document.getElementById('f-wish').value.trim() || '—',
+        sprache: 'DE',
+        quelle: 'arganiaspinosa.ch'
+      };
+
+      try {
+        const res = await fetch(APPS_SCRIPT_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain' }, // Keeps Apps Script CORS happy
+          body: JSON.stringify(payload)
+        });
+
+        // Formal Swiss greeting: Herr/Frau [Nachname]
+        const anrede = document.getElementById('f-anrede').value.trim();
+        const nachname = payload.nachname;
+        const greeting = (anrede && nachname)
+          ? 'Vielen Dank, ' + anrede + ' ' + nachname + '!'
+          : nachname
+            ? 'Vielen Dank, ' + nachname + '!'
+            : 'Vielen Dank!';
+        document.getElementById('suc-greeting').textContent = greeting;
+
+        // Pre-fill WhatsApp with a professional inquiry message
+        // ⚠️  Replace +4141763998857 with your real WhatsApp business number
+        const waNumber = '41763998857';
+        const waMessage = encodeURIComponent(
+          'Guten Tag, Argania Spinosa.\n\n' +
+          'Ich habe soeben eine Reservierung für die Medina Heritage Saddle Bag aufgegeben' +
+          (nachname ? ' (' + (anrede ? anrede + ' ' : '') + nachname + ')' : '') + '.\n\n' +
+          'Gerne hätte ich weitere Informationen zur Lieferzeit und den verfügbaren Gravuroptionen.\n\n' +
+          'Herzlichen Dank.'
+        );
+        document.getElementById('btn-whatsapp').href =
+          'https://wa.me/' + waNumber + '?text=' + waMessage;
+
+        document.getElementById('wl-content').style.display = 'none';
+        document.getElementById('wl-success').classList.add('show');
+        document.getElementById('wl-success').scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+      } catch (err) {
+        console.error('Formular-Fehler:', err);
+        alert('Es gab einen Fehler beim Speichern Ihrer Reservierung.\nBitte schreiben Sie uns direkt an hello@arganiaspinosa.ch');
+        btn.textContent = origText;
+        btn.disabled = false;
+      }
+    });
+  </script>
+
+</body>
+
+</html>
